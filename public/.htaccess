@@ -1,0 +1,8 @@
+RewriteEngine On
+
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+Options -MultiViews
+DirectoryIndex index.html
+ErrorDocument 404 /404.html

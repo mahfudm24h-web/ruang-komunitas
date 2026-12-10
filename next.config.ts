@@ -1,11 +1,8 @@
 import type { NextConfig } from "next";
 
-const nextConfig: NextConfig = {
-  output: "export",
-  trailingSlash: true,
-  images: {
-    unoptimized: true,
-  },
-};
+// Berjalan sebagai aplikasi Next.js penuh (server) di Vercel.
+// Tidak lagi memakai `output: "export"`, jadi Server Components,
+// Route Handlers, Proxy, dan optimasi gambar aktif kembali.
+const nextConfig: NextConfig = {};
 
 export default nextConfig;
